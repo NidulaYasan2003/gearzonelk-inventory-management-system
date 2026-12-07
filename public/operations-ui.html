@@ -625,6 +625,7 @@
           <td style="white-space:nowrap;">
             <button type="button" class="btn btn-warning btn-sm" onclick="openEditOrderModal('${o.orderId}')">Edit</button>
             <a class="btn btn-sm" href="/orders/invoice/${o.orderId}" target="_blank">Print Bill</a>
+            <a class="btn btn-secondary btn-sm" href="/orders/label/${encodeURIComponent(o.orderId)}">Delivery label</a>
             <button type="button" class="btn btn-danger btn-sm" onclick="deleteOrder('${o.orderId}')">Delete</button>
           </td>
         </tr>

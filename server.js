@@ -55,6 +55,10 @@ app.get(['/operations', '/operations-ui.html'], requireAdminAuth, (req, res) => 
   res.sendFile(path.join(publicDir, 'operations-ui.html'));
 });
 
+app.get('/orders/label/:orderId', requireAdminAuth, (req, res) => {
+  res.set('Cache-Control', 'no-store').sendFile(path.join(publicDir, 'delivery-label.html'));
+});
+
 app.use(createOperationsRouter({ publicDir, authMiddleware: requireAdminAuth }));
 
 app.listen(PORT, () => {

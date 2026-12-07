@@ -28,7 +28,7 @@ function overview() {
 function orderDetails(o) {
   const field = (label,value) => `<div><dt>${label}</dt><dd>${escapeHtml(value || 'Not recorded')}</dd></div>`;
   const items = (o.items || []).map(i => `<div class="row"><span>${escapeHtml(i.description || i.productName || i.sku)}<small>${escapeHtml(i.sku)}</small></span><b>× ${escapeHtml(i.qty)}</b></div>`).join('');
-  return `<div class="eyebrow">Reserved · ${escapeHtml(o.date)}</div><h2>${escapeHtml(o.orderId)}</h2><dl>${field('Recipient',o.customer)}${field('Phone',o.phone)}${field('Delivery address',o.address)}${field('Order notes',o.notes)}</dl><h2>Packing list</h2>${items || empty('No items recorded.')}<dl>${field('Order total',money(o.total))}${field('Balance due',money(o.balance))}</dl><div class="actions"><a class="link" href="/orders/invoice/${encodeURIComponent(o.orderId)}">Open invoice ↗</a><button id="send">Mark dispatched</button></div>`;
+  return `<div class="eyebrow">Reserved · ${escapeHtml(o.date)}</div><h2>${escapeHtml(o.orderId)}</h2><dl>${field('Recipient',o.customer)}${field('Phone',o.phone)}${field('Delivery address',o.address)}${field('Order notes',o.notes)}</dl><h2>Packing list</h2>${items || empty('No items recorded.')}<dl>${field('Order total',money(o.total))}${field('Balance due',money(o.balance))}</dl><div class="actions"><a class="link" href="/orders/invoice/${encodeURIComponent(o.orderId)}">Open invoice ↗</a><a class="link" href="/orders/label/${encodeURIComponent(o.orderId)}?from=dispatch">Print delivery label</a><button id="send">Mark dispatched</button></div>`;
 }
 
 function showQueue() {

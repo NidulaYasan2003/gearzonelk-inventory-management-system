@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Delivery label · GearZone LK</title>
+<style>
+@page{size:4in 6in;margin:0}
+*{box-sizing:border-box}body{margin:0;background:#0a1524;color:#f2f7ff;font:15px/1.4 "Segoe UI",Arial,sans-serif}
+main{max-width:520px;margin:30px auto;padding:0 16px}nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+a{color:#7cdeff}button{background:#69defa;color:#0b2132;border:0;border-radius:7px;padding:10px 16px;font:600 14px inherit;font-family:inherit;cursor:pointer}button:disabled{opacity:.45;cursor:default}
+.hint,#status{color:#c7d4e3}.label{width:min(100%,4in);min-height:6in;margin:18px auto;background:white;color:#101923;padding:.23in;display:flex;flex-direction:column;overflow-wrap:anywhere}
+[hidden]{display:none!important}.brand{display:flex;align-items:center;justify-content:space-between;border-bottom:3px solid #152a40;padding-bottom:12px}.brand img{width:78px;height:46px;object-fit:cover}.brand b,.caption{font-size:10pt;letter-spacing:.09em;text-transform:uppercase}.destination{padding:18px 0}.caption{color:#29445e;font-weight:700}.name{font-size:21pt;line-height:1.12;margin:5px 0 10px}.address,.phone{white-space:pre-line;line-height:1.32}.address{font-size:15pt}.phone{font-size:14pt;font-weight:700;margin-top:12px}.reference{padding:12px 0;border-top:1px solid #8996a2}.reference strong{display:block;font:700 15pt monospace}.sender{border-top:2px solid #152a40;padding-top:10px;margin-top:auto}.sender span{display:block}.warning{color:#ffe0a4}
+@media print{body{background:white}main{margin:0;padding:0;max-width:none}nav,.hint,#status{display:none}.label{width:4in;max-width:100%;min-height:5.98in;margin:0;break-inside:avoid}.label[hidden]{display:none!important}}
+</style></head>
+<body><main><nav aria-label="Label actions"><a href="/operations#orders" id="back">Back to orders</a><button id="print" disabled>Print label</button></nav>
+<p class="hint">4 × 6 inch parcel label. Use portrait orientation and 100% scale.</p><p id="status" role="status">Loading delivery details…</p>
+<article class="label" hidden><header class="brand"><img src="/logo.png" alt="GearZone LK"><b>Delivery label</b></header>
+<section class="destination"><div class="caption">Ship to</div><h1 class="name" id="name"></h1><div class="address" id="address"></div><div class="phone" id="phone"></div></section>
+<div class="reference"><span class="caption">Order reference</span><strong id="ref"></strong></div>
+<footer class="sender"><div class="caption">Sender</div><strong id="sender"></strong><span id="contact"></span></footer></article></main>
+<script>
+const byId = id => document.getElementById(id);
+async function loadLabel() {
+  try {
+    const id = decodeURIComponent(location.pathname.split('/').filter(Boolean).pop());
+    if (new URLSearchParams(location.search).get('from') === 'dispatch') {
+      byId('back').href = '/dispatch?order=' + encodeURIComponent(id);
+      byId('back').textContent = 'Back to dispatch';
+    }
+    const response = await fetch('/api/orders/' + encodeURIComponent(id), {cache:'no-store'});
+    if (!response.ok) throw new Error(response.status === 404 ? 'Order not found.' : 'Could not load this delivery label.');
+    const {order, settings} = await response.json();
+    if (!String(order.address || '').trim() || !String(order.customer || '').trim()) {
+      byId('status').textContent = 'Add a recipient name and delivery address in Operations, then reopen the label.';
+      return;
+    }
+    byId('name').textContent = order.customer;
+    byId('address').textContent = order.address;
+    byId('phone').textContent = order.phone || '';
+    byId('ref').textContent = order.orderId;
+    byId('sender').textContent = settings.businessName || 'GearZone LK';
+    byId('contact').textContent = settings.phone || '';
+    document.title = order.orderId + ' · Delivery label';
+    document.querySelector('.label').hidden = false;
+    byId('status').textContent = order.phone ? '' : 'No recipient phone number is recorded for this order.';
+    byId('print').disabled = false;
+    byId('print').onclick = () => window.print();
+  } catch (error) {
+    byId('status').textContent = error.message;
+  }
+}
+loadLabel();
+</script></body></html>
