@@ -58,5 +58,5 @@ app.get(['/operations', '/operations-ui.html'], requireAdminAuth, (req, res) => 
 app.use(createOperationsRouter({ publicDir, authMiddleware: requireAdminAuth }));
 
 app.listen(PORT, () => {
-  console.log(`Inventory dashboard available at http://localhost:${PORT}/operations`);
+  console.log(`GearZone LK workspace available at http://localhost:${PORT}/`);
 });

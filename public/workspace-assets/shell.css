@@ -1,0 +1,9 @@
+
+:root{--page:#091320;--surface:#101e30;--deep:#0a1726;--edge:#2a3c54;--primary:#69defa;--quiet:#a4b4cd;--ink:#f4f7ff;color-scheme:dark}
+body{margin:0;padding:0;background:var(--page);color:var(--ink);font-family:Inter,"Segoe UI",Arial,sans-serif}
+header.app-bar{width:100%;max-width:none;background:#0b1828;border:0;border-bottom:1px solid var(--edge);padding:0;margin:0;display:block}
+.app-inner,.app-main{width:min(1320px,94%);margin:auto}.app-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:78px}
+.app-brand{display:flex;align-items:center;gap:14px;color:var(--quiet);text-decoration:none;font-weight:600;font-size:14px}.app-brand img{width:86px;height:50px;object-fit:cover;border-radius:6px}.app-brand span{border-left:1px solid var(--edge);padding-left:14px}
+.app-nav{display:flex;gap:5px}.app-nav a{display:inline-block;font-size:14px;text-decoration:none;font-weight:600;color:var(--quiet);padding:9px 15px;border-radius:7px}.app-nav a:hover,.app-nav a[aria-current]{background:#193149;color:var(--primary)}
+:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+@media(max-width:640px){.app-inner{min-height:65px;gap:5px}.app-brand span{display:none}.app-brand img{width:68px;height:42px}.app-nav a{padding:7px 9px}}
