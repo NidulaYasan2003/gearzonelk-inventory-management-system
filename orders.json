@@ -1,0 +1,74 @@
+[
+  {
+    "orderId": "GZW260001",
+    "label": "Pending Bank Slip",
+    "status": "CANCELLED",
+    "customerName": "Yasan Pitigala",
+    "customerPhone": "94766661033",
+    "deliveryDetails": "P.K.N.Y.Pitigala\nTemple Junction,\nBujjampola,\nDankotuwa.\n0766661033",
+    "paymentMethod": "Bank Transfer",
+    "items": [
+      {
+        "id": "GZ-MSE-001",
+        "name": "Fantech Thor X9 Gaming Mouse",
+        "short_name": "Fantech Thor X9",
+        "price_lkr": 3690,
+        "qty": 4
+      }
+    ],
+    "subtotalLKR": 14760,
+    "createdAt": "2026-11-30T00:17:01.743Z",
+    "emailed": true,
+    "emailedAt": "2026-11-30T00:17:20.195Z",
+    "updatedAt": "2026-12-01T16:10:17.607Z"
+  },
+  {
+    "orderId": "GZW260002",
+    "label": "Manual COD Order",
+    "language": "en",
+    "status": "CANCELLED",
+    "customerName": "245078A Nidula Yasan",
+    "customerPhone": "0766661033",
+    "deliveryDetails": "325,Temple Junction,Bujjampola,Dankotuwa",
+    "paymentMethod": "Cash on Delivery (COD)",
+    "items": [
+      {
+        "id": "GZ-MSE-001",
+        "name": "Fantech Thor X9 Gaming Mouse",
+        "short_name": "Fantech Thor X9 Gaming M",
+        "price_lkr": 3690,
+        "qty": 1
+      }
+    ],
+    "subtotalLKR": 3690,
+    "adminNote": "",
+    "createdAt": "2026-12-01T15:17:56.314Z",
+    "emailed": true,
+    "emailedAt": "2026-12-01T15:44:08.596Z",
+    "updatedAt": "2026-12-01T16:10:21.095Z"
+  },
+  {
+    "orderId": "GZW260003",
+    "label": "Pending Bank Slip",
+    "language": "si",
+    "status": "CANCELLED",
+    "customerName": "Yasan Pitigala",
+    "customerPhone": "94766661033",
+    "deliveryDetails": "Ruwan Fernando \nAnuradhapura\n07666661033",
+    "paymentMethod": "Bank Transfer",
+    "items": [
+      {
+        "id": "GZ-MSE-002",
+        "name": "Fantech Phantom II VX6 Gaming Mouse",
+        "short_name": "Fantech Phantom II VX6",
+        "price_lkr": 3790,
+        "qty": 1
+      }
+    ],
+    "subtotalLKR": 3790,
+    "createdAt": "2026-12-01T16:41:44.863Z",
+    "emailed": true,
+    "emailedAt": "2026-12-01T16:44:07.989Z",
+    "updatedAt": "2026-12-07T19:54:40.257Z"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "GZ-MSE-001",
+    "short_name": "Fantech Thor X9",
+    "name": "Fantech Thor X9 Gaming Mouse",
+    "category": "Mice",
+    "price_lkr": 3690,
+    "in_stock": true,
+    "warranty": "6 months",
+    "specs": "Wired RGB gaming mouse"
+  },
+  {
+    "id": "GZ-MSE-002",
+    "short_name": "Fantech Phantom II VX6",
+    "name": "Fantech Phantom II VX6 Gaming Mouse",
+    "category": "Mice",
+    "price_lkr": 3790,
+    "in_stock": true,
+    "warranty": "6 months",
+    "specs": "Wired macro RGB gaming mouse, up to 7200 DPI, 7 programmable buttons, 20M click switches"
+  },
+  {
+    "id": "GZ-MSE-003",
+    "short_name": "Fantech Raigor II WG10",
+    "name": "Fantech Raigor II WG10 Gaming W/L Mouse",
+    "category": "Mice",
+    "price_lkr": 2990,
+    "in_stock": true,
+    "warranty": "6 months",
+    "specs": "2.4GHz wireless gaming mouse, up to 2000 DPI, 6 buttons, PixArt optical sensor, 1x AA battery"
+  },
+  {
+    "id": "GZ-MSE-004",
+    "short_name": "Fantech Go W608",
+    "name": "Fantech Go W608 Office Mouse",
+    "category": "Mice",
+    "price_lkr": 1990,
+    "in_stock": true,
+    "warranty": "6 months",
+    "specs": "Wireless office mouse"
+  },
+  {
+    "id": "GZ-KBD-001",
+    "short_name": "Fantech Fighter 3 K614L",
+    "name": "Fantech Fighter III K614L Gaming Keyboard",
+    "category": "Keyboard",
+    "price_lkr": 4590,
+    "in_stock": true,
+    "warranty": "6 months",
+    "specs": "Wired full-size 104-key membrane gaming keyboard, 26-key anti-ghosting, RGB backlight"
+  },
+  {
+    "id": "GZ-KBD-002",
+    "short_name": "Fantech Go K211",
+    "name": "Fantech Go K211 Office Keyboard",
+    "category": "Keyboard",
+    "price_lkr": 1690,
+    "in_stock": true,
+    "warranty": "6 months",
+    "specs": "Wired full-size 104-key membrane office keyboard, plug-and-play USB"
+  },
+  {
+    "id": "GZ-KMC-001",
+    "short_name": "Fantech Go WK900 Combo",
+    "name": "Fantech Go WK900 W/L Keyboard Mouse Combo",
+    "category": "Combo",
+    "price_lkr": 4890,
+    "in_stock": true,
+    "warranty": "6 months",
+    "specs": "2.4GHz wireless full-size 104-key keyboard and 4-button mouse (up to 1600 DPI) sharing 1 USB receiver"
+  },
+  {
+    "id": "GZ-MAT-001",
+    "short_name": "Fantech Vigil MP806 XL",
+    "name": "Fantech Vigil MP806 XL Gaming Mousepad",
+    "category": "Mousepad",
+    "price_lkr": 2890,
+    "in_stock": true,
+    "warranty": "No warranty",
+    "specs": "Extended XL gaming mousepad"
+  },
+  {
+    "id": "GZ-MAT-002",
+    "short_name": "Fantech Vigil MP296 S",
+    "name": "Fantech Vigil MP296 S Gaming Mousepad",
+    "category": "Mousepad",
+    "price_lkr": 890,
+    "in_stock": true,
+    "warranty": "No warranty",
+    "specs": "Small gaming mousepad"
+  },
+  {
+    "id": "GZ-MAT-003",
+    "short_name": "Q3 Mouse Pad",
+    "name": "Q3 Mouse Pad",
+    "category": "Mousepad",
+    "price_lkr": 390,
+    "in_stock": true,
+    "warranty": "No warranty",
+    "specs": "Standard mouse pad"
+  },
+  {
+    "id": "GZ-MAT-004",
+    "short_name": "Gel Mouse Pad",
+    "name": "Gel Mouse Pad",
+    "category": "Mousepad",
+    "price_lkr": 390,
+    "in_stock": true,
+    "warranty": "No warranty",
+    "specs": "Ergonomic wrist-rest gel mouse pad"
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "STK-0001",
+    "date": "2026-11-27",
+    "sku": "GZ-MSE-001",
+    "reason": "Opening stock",
+    "qtyChange": 1,
+    "reference": "NEOVIEW (PVT) LIMITED",
+    "notes": "First Purchase"
+  },
+  {
+    "id": "STK-0002",
+    "date": "2026-11-27",
+    "sku": "GZ-MSE-002",
+    "reason": "Opening stock",
+    "qtyChange": 1,
+    "reference": "NEOVIEW (PVT) LIMITED",
+    "notes": "First Purchase"
+  },
+  {
+    "id": "STK-0003",
+    "date": "2026-11-27",
+    "sku": "GZ-MSE-003",
+    "reason": "Opening stock",
+    "qtyChange": 1,
+    "reference": "NEOVIEW (PVT) LIMITED",
+    "notes": "First Purchase"
+  },
+  {
+    "id": "STK-0004",
+    "date": "2026-11-27",
+    "sku": "GZ-MSE-004",
+    "reason": "Opening stock",
+    "qtyChange": 1,
+    "reference": "NEOVIEW (PVT) LIMITED",
+    "notes": "First Purchase"
+  },
+  {
+    "id": "STK-0005",
+    "date": "2026-11-27",
+    "sku": "GZ-KBD-001",
+    "reason": "Opening stock",
+    "qtyChange": 1,
+    "reference": "NEOVIEW (PVT) LIMITED",
+    "notes": "First Purchase"
+  },
+  {
+    "id": "STK-0006",
+    "date": "2026-11-27",
+    "sku": "GZ-KBD-002",
+    "reason": "Opening stock",
+    "qtyChange": 1,
+    "reference": "NEOVIEW (PVT) LIMITED",
+    "notes": "First Purchase"
+  },
+  {
+    "id": "STK-0007",
+    "date": "2026-11-27",
+    "sku": "GZ-KMC-001",
+    "reason": "Opening stock",
+    "qtyChange": 1,
+    "reference": "NEOVIEW (PVT) LIMITED",
+    "notes": "First Purchase"
+  },
+  {
+    "id": "STK-0008",
+    "date": "2026-11-27",
+    "sku": "GZ-MAT-001",
+    "reason": "Opening stock",
+    "qtyChange": 1,
+    "reference": "NEOVIEW (PVT) LIMITED",
+    "notes": "First Purchase"
+  },
+  {
+    "id": "STK-0009",
+    "date": "2026-11-27",
+    "sku": "GZ-MAT-002",
+    "reason": "Opening stock",
+    "qtyChange": 1,
+    "reference": "NEOVIEW (PVT) LIMITED",
+    "notes": "First Purchase"
+  },
+  {
+    "id": "STK-0010",
+    "date": "2026-11-27",
+    "sku": "GZ-MAT-003",
+    "reason": "Opening stock",
+    "qtyChange": 2,
+    "reference": "NEOVIEW (PVT) LIMITED",
+    "notes": "First Purchase"
+  },
+  {
+    "id": "STK-0011",
+    "date": "2026-11-27",
+    "sku": "GZ-MAT-004",
+    "reason": "Opening stock",
+    "qtyChange": 2,
+    "reference": "NEOVIEW (PVT) LIMITED",
+    "notes": "First Purchase"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "sku": "GZ-MSE-001",
+    "name": "FANTECH THOR X9 GAMING MOUSE",
+    "category": "Mice",
+    "description": "FANTECH THOR X9 GAMING MOUSE",
+    "reorderAt": 3,
+    "active": true,
+    "short_name": "Fantech Thor X9",
+    "specs": "Wired RGB gaming mouse"
+  },
+  {
+    "sku": "GZ-MSE-002",
+    "name": "FANTECH PHANTOM II VX6 GAMING MOUSE",
+    "category": "Mice",
+    "description": "Gaming Mouse",
+    "reorderAt": 3,
+    "active": true,
+    "short_name": "Fantech Phantom II VX6",
+    "specs": "Wired macro RGB gaming mouse, up to 7200 DPI, 7 programmable buttons, 20M click switches"
+  },
+  {
+    "sku": "GZ-MSE-003",
+    "name": "FANTECH RAIGOR II WG10 GAMING W/L MOUSE",
+    "category": "Mice",
+    "description": "Gaming Mouse W/L",
+    "reorderAt": 2,
+    "active": true,
+    "short_name": "Fantech Raigor II WG10",
+    "specs": "2.4GHz wireless gaming mouse, up to 2000 DPI, 6 buttons, PixArt optical sensor, 1x AA battery"
+  },
+  {
+    "sku": "GZ-MSE-004",
+    "name": "FANTECH GO W608 OFFICE MOUSE",
+    "category": "Mice",
+    "description": "Office Mouse",
+    "reorderAt": 2,
+    "active": true,
+    "short_name": "Fantech Go W608",
+    "specs": "Wireless office mouse"
+  },
+  {
+    "sku": "GZ-KBD-001",
+    "name": "FANTECH FIGHTER III K614L GAMING KEYBOARD",
+    "category": "Keyboard",
+    "description": "Gaming Keyboard",
+    "reorderAt": 1,
+    "active": true,
+    "short_name": "Fantech Fighter 3 K614L",
+    "specs": "Wired full-size 104-key membrane gaming keyboard, 26-key anti-ghosting, RGB backlight"
+  },
+  {
+    "sku": "GZ-KBD-002",
+    "name": "FANTECH GO K211 OFFICE KEYBOARD",
+    "category": "Keyboard",
+    "description": "Office Keyboard",
+    "reorderAt": 1,
+    "active": true,
+    "short_name": "Fantech Go K211",
+    "specs": "Wired full-size 104-key membrane office keyboard, plug-and-play USB"
+  },
+  {
+    "sku": "GZ-KMC-001",
+    "name": "FANTECH GO WK900 W/L KEYBOARD MOUSE COMBO",
+    "category": "Combo",
+    "description": "Office K/M Combo",
+    "reorderAt": 1,
+    "active": true,
+    "short_name": "Fantech Go WK900 Combo",
+    "specs": "2.4GHz wireless full-size 104-key keyboard and 4-button mouse (up to 1600 DPI) sharing 1 USB receiver"
+  },
+  {
+    "sku": "GZ-MAT-001",
+    "name": "FANTECH VIGIL MP806 XL GAMING MOUSEPAD",
+    "category": "Mousepad",
+    "description": "FANTECH VIGIL MP806 XL GAMING MOUSEPAD",
+    "reorderAt": 1,
+    "active": true,
+    "short_name": "Fantech Vigil MP806 XL",
+    "specs": "Extended XL gaming mousepad"
+  },
+  {
+    "sku": "GZ-MAT-002",
+    "name": "FANTECH VIGIL MP296 S GAMING MOUSEPAD",
+    "category": "Mousepad",
+    "description": "FANTECH VIGIL MP296 S GAMING MOUSEPAD",
+    "reorderAt": 1,
+    "active": true,
+    "short_name": "Fantech Vigil MP296 S",
+    "specs": "Small gaming mousepad"
+  },
+  {
+    "sku": "GZ-MAT-003",
+    "name": "Q3 MOUSE PAD",
+    "category": "Mousepad",
+    "description": "Q3 MOUSE PAD",
+    "reorderAt": 2,
+    "active": true,
+    "short_name": "Q3 Mouse Pad",
+    "specs": "Standard mouse pad"
+  },
+  {
+    "sku": "GZ-MAT-004",
+    "name": "GEL MOUSE PAD",
+    "category": "Mousepad",
+    "description": "GEL MOUSE PAD",
+    "reorderAt": 2,
+    "active": true,
+    "short_name": "Gel Mouse Pad",
+    "specs": "Ergonomic wrist-rest gel mouse pad"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "termsId": "GZT-0001",
+    "sku": "GZ-MSE-001",
+    "validFrom": "2026-11-27",
+    "sellingPrice": 3690,
+    "unitCost": 2870,
+    "warrantyLength": 6,
+    "warrantyUnit": "Months",
+    "notes": "Verify cost"
+  },
+  {
+    "termsId": "GZT-0002",
+    "sku": "GZ-MSE-002",
+    "validFrom": "2026-11-27",
+    "sellingPrice": 3790,
+    "unitCost": 2970,
+    "warrantyLength": 6,
+    "warrantyUnit": "Months",
+    "notes": "Verify cost"
+  },
+  {
+    "termsId": "GZT-0003",
+    "sku": "GZ-MSE-003",
+    "validFrom": "2026-11-27",
+    "sellingPrice": 2990,
+    "unitCost": 2090,
+    "warrantyLength": 6,
+    "warrantyUnit": "Months",
+    "notes": ""
+  },
+  {
+    "termsId": "GZT-0004",
+    "sku": "GZ-MSE-004",
+    "validFrom": "2026-11-27",
+    "sellingPrice": 1990,
+    "unitCost": 1390,
+    "warrantyLength": 6,
+    "warrantyUnit": "Months",
+    "notes": ""
+  },
+  {
+    "termsId": "GZT-0005",
+    "sku": "GZ-KBD-001",
+    "validFrom": "2026-11-27",
+    "sellingPrice": 4590,
+    "unitCost": 3870,
+    "warrantyLength": 6,
+    "warrantyUnit": "Months",
+    "notes": ""
+  },
+  {
+    "termsId": "GZT-0006",
+    "sku": "GZ-KBD-002",
+    "validFrom": "2026-11-27",
+    "sellingPrice": 1690,
+    "unitCost": 1420,
+    "warrantyLength": 6,
+    "warrantyUnit": "Months",
+    "notes": ""
+  },
+  {
+    "termsId": "GZT-0007",
+    "sku": "GZ-KMC-001",
+    "validFrom": "2026-11-27",
+    "sellingPrice": 4890,
+    "unitCost": 3120,
+    "warrantyLength": 6,
+    "warrantyUnit": "Months",
+    "notes": ""
+  },
+  {
+    "termsId": "GZT-0008",
+    "sku": "GZ-MAT-001",
+    "validFrom": "2026-11-27",
+    "sellingPrice": 2890,
+    "unitCost": 1750,
+    "warrantyLength": 0,
+    "warrantyUnit": "None",
+    "notes": ""
+  },
+  {
+    "termsId": "GZT-0009",
+    "sku": "GZ-MAT-002",
+    "validFrom": "2026-11-27",
+    "sellingPrice": 890,
+    "unitCost": 620,
+    "warrantyLength": 0,
+    "warrantyUnit": "None",
+    "notes": ""
+  },
+  {
+    "termsId": "GZT-0010",
+    "sku": "GZ-MAT-003",
+    "validFrom": "2026-11-27",
+    "sellingPrice": 390,
+    "unitCost": 200,
+    "warrantyLength": 0,
+    "warrantyUnit": "None",
+    "notes": ""
+  },
+  {
+    "termsId": "GZT-0011",
+    "sku": "GZ-MAT-004",
+    "validFrom": "2026-11-27",
+    "sellingPrice": 290,
+    "unitCost": 160,
+    "warrantyLength": 0,
+    "warrantyUnit": "None",
+    "notes": ""
+  },
+  {
+    "termsId": "GZT-0012",
+    "sku": "GZ-MSE-001",
+    "validFrom": "2026-12-01",
+    "sellingPrice": 3690,
+    "unitCost": 2870,
+    "warrantyLength": 6,
+    "warrantyUnit": "Months",
+    "notes": ""
+  }
+]
